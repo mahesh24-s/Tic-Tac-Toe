@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+    width: 100vw;
+    min-height: 100vh;
+    background-size: 100% 250%;
+    /* background-image: url(2776793.jpg); */
+    background-image: linear-gradient(to bottom right,rgba(0, 0, 255, 0.67),rgb(235, 115, 235),pink);
+    display: grid;
+    place-items: center;
+}
+
+.game-info{
+    border: 1px solid rgba(255, 255, 255, 0.254);
+    color: white;
+    position: absolute;
+    top: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius:0.7rem ;
+    padding: 0.5rem 2.5rem;
+}
+
+.tic-tac-toe{
+    display: grid;
+    width: 90%;
+    max-width: 17rem;
+    grid-template-columns: repeat(3,1fr);
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius:0.7rem ;
+    border: 1px solid rgba(255, 255, 255, 0.254);
+    padding: 1.7rem;
+    aspect-ratio: 1/1; 
+    /* to make it look squarish */
+}
+
+.box{
+    position: relative;
+    cursor: pointer;
+    width: 100%;
+    aspect-ratio: 1/1;
+    font-size: 2.5rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1,.box2,.box4,.box5{
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.box3,.box6{
+    border-bottom: 2px solid white;
+}
+
+.box7,.box8{
+    border-right: 2px solid white;
+}
+
+.btn{
+    background-color: rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    color: white;
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.255);
+    padding: 0.5rem;
+    display: none;
+}
+
+.btn.active{
+    display: flex;
+}
+
+.win{
+    background-color: rgba(0, 255, 0, 0.303);
+}
+
